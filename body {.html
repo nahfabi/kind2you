@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffdfc;
+    color: #444;
+}
+
+header {
+    background: linear-gradient(90deg, #ffb6c1, #ffd700);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 1.8rem;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+.banner {
+    background: url('img/banner.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #ffb6c1;
+}
+
+.banner .btn {
+    background: #ffd700;
+    padding: 10px 20px;
+    color: #444;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.banner .btn:hover {
+    background: #ffcc33;
+}
+
+section h2 {
+    text-align: center;
+    margin-top: 40px;
+    color: #d46a89;
+}
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto {
+    border: 2px solid #ffd700;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.produto img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.produto h3 {
+    color: #d46a89;
+}
+
+.produto p {
+    color: #555;
+}
+
+.produto button {
+    background: #ffb6c1;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.produto button:hover {
+    background: #d46a89;
+}
+
+#contato {
+    background: #fff4f6;
+    padding: 40px;
+    text-align: center;
+    border-top: 3px solid #ffd700;
+}
+
+form input, form textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+}
+
+form button {
+    background: #ffd700;
+    color: #444;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #ffcc33;
+}
+
+footer {
+    background: linear-gradient(90deg, #ffb6c1, #ffd700);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Modal do carrinho */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+    border: 2px solid #ffd700;
+}
+
+.fechar {
+    float: right;
+    font-size: 20px;
+    cursor: pointer;
+    color: #d46a89;
+}
